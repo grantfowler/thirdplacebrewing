@@ -1,0 +1,77 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+
+<BaseLayout title="Coming Soon">
+  <div class="min-h-screen flex items-center justify-center bg-gradient-to-b from-cream to-copper-50">
+    <div class="max-w-2xl mx-auto px-6 py-16 text-center">
+      
+      <!-- Logo/Icon -->
+      <div class="mb-8">
+        <span class="text-6xl">🍺</span>
+      </div>
+      
+      <!-- Name -->
+      <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl text-dark font-bold mb-4">
+        Third Place Brewing
+      </h1>
+      
+      <!-- Tagline -->
+      <p class="text-xl sm:text-2xl text-copper-700 mb-8">
+        Durham, NC
+      </p>
+      
+      <!-- Description -->
+      <div class="max-w-lg mx-auto mb-12">
+        <p class="text-lg text-dark/70 leading-relaxed">
+          Something's brewing. A new gathering place for the community — 
+          where good beer meets good company.
+        </p>
+      </div>
+      
+      <!-- Divider -->
+      <div class="flex items-center justify-center gap-4 mb-12">
+        <div class="h-px w-12 bg-copper-300"></div>
+        <span class="text-copper-400">✦</span>
+        <div class="h-px w-12 bg-copper-300"></div>
+      </div>
+      
+      <!-- Email Signup -->
+      <div class="max-w-md mx-auto">
+        <p class="text-sm text-dark/60 mb-4 uppercase tracking-wide">
+          Stay in the loop
+        </p>
+        
+        <form 
+          action="https://formspree.io/f/YOUR_FORM_ID" 
+          method="POST"
+          class="flex flex-col sm:flex-row gap-3"
+        >
+          <input 
+            type="email" 
+            name="email" 
+            placeholder="your@email.com"
+            required
+            class="flex-grow px-4 py-3 rounded-lg border border-copper-200 bg-white focus:outline-none focus:ring-2 focus:ring-copper-400 focus:border-transparent"
+          />
+          <button 
+            type="submit"
+            class="px-6 py-3 bg-copper-600 text-white font-medium rounded-lg hover:bg-copper-500 transition-colors"
+          >
+            Notify Me
+          </button>
+        </form>
+        
+        <p class="text-xs text-dark/40 mt-4">
+          We'll let you know when we're ready to open our doors.
+        </p>
+      </div>
+      
+      <!-- Footer -->
+      <div class="mt-16 text-sm text-dark/40">
+        <p>© 2025 Third Place Brewing</p>
+      </div>
+      
+    </div>
+  </div>
+</BaseLayout>

@@ -1,0 +1,34 @@
+---
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = "A new craft brewery coming to Durham, NC" } = Astro.props;
+---
+
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    
+    <title>{title} | Third Place Brewing</title>
+    <meta name="description" content={description} />
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={`${title} | Third Place Brewing`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:image" content="/og-image.svg" />
+    
+    <!-- Analytics (self-hosted GoatCounter) -->
+    <script data-goatcounter="https://analytics.fowler.haus/count" async src="https://analytics.fowler.haus/count.js"></script>
+  </head>
+  <body class="min-h-screen flex flex-col">
+    <main class="flex-grow">
+      <slot />
+    </main>
+  </body>
+</html>
